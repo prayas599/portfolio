@@ -100,7 +100,7 @@ className="px-3 py-1 rounded bg-gray-700 text-white hover:bg-gray-600"
 
 {/* Bitmoji Avatar */}
 <a
-  href="https://github.com/Oblivion-2k"
+  href="https://github.com/prayas599"
   target="_blank"
 >
 <motion.img
